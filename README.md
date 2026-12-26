@@ -1,3 +1,5 @@
+Don't expect this to be anything impressive. It was a university project done back in 2021, and a code overhaul done recently. Better look at more recent stuff
+
 # Linux-Custom-Shell
 
 Written in C, this project is a custom implementation of a Linux shell. The project also provides a Server / Client implementation where the main shell executable can be used to execute a command and return its output by passing the command as an argument (e.g. **./fp ls**).
